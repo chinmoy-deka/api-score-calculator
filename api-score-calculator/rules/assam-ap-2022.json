@@ -1,0 +1,7 @@
+{
+ "id":"assam-ap-2022","title":"Assam Assistant Professor — 2022 OM","authority":"Government of Assam, Higher Education Department","reference":"AHE.239/2021/68","date":"2022-01-24","status":"initial interpretation; verify before official use","max":100,
+ "academic":{"class10":{"max":9,"thresholds":[[85,9],[75,7],[65,5],[50,3],[0,2]]},"class12":{"max":9,"thresholds":[[85,9],[75,7],[65,5],[50,3],[0,2]]},"graduation":{"max":24,"thresholds":[[90,24],[85,22],[80,17],[50,12],[0,7]]},"postgraduation":{"max":30,"thresholds":[[90,30],[80,27],[65,22],[55,17]],"belowMinimum":"manual-review"}},
+ "research":{"phd":13,"mphilMtech":2,"journal":{"per":0.5,"max":2},"conference":{"per":1,"max":2},"book":{"per":0.5,"max":1},"teaching":{"max":2,"minMonths":3,"fullMonths":12}},
+ "extracurricular":{"ncc":1,"gold":1,"sports":1},"interviewMax":3,
+ "notes":["Eligibility and score are separate; all awards are subject to verification.","Postgraduate scores below 55% and category-specific relaxations require manual review.","CGPA must be converted using the awarding university’s prescribed formula.","Research degree recognition, publication eligibility and teaching institution eligibility must be checked against the OM.","Teaching duration is provisionally prorated for 3–12 months; longer duration capped at 2. Verify interpretation.","Combined PhD and MPhil/MTech awards require confirmation of the applicable official interpretation."]
+}
